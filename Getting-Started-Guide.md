@@ -150,6 +150,25 @@ You need to run this command once.
 
 The Application resource is defined by the [https://github.com/kubernetes/community/tree/master/sig-apps](Kubernetes SIG-apps) community. The source code can be found on [https://github.com/kubernetes-sigs/application](github.com/kubernetes-sigs/application).
 
+### Install the Application
+Navigate to the `image-analytics-solution` directory:
+```
+cd gcpvision/
+```
+
+### Configure the app with environment variables
+Choose an registry name, [https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/](namespace) for the app. In most cases, you can use the `default` namespace.
+```
+export REGISTRY=gcr.io/$(gcloud config get-value project | tr ':' '/')
+export NAMESPACE=default
+```
+Set the below environment variables as it is
+```
+export APP_NAME=image-analytics-solution
+export TAG=1.5
+```
+
+
 Maintenance & Support
 =====================
 
