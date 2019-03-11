@@ -20,22 +20,22 @@ and not meant for external distribution.
 Introduction
 ============
 
-> The Image Analytics Solution is an online portal for analysis of images. The images are analyzed on various parameters such as landmark recognition, facial expression recognition, safe-search, text extraction, logo detection, label application etc. The user is required to upload images and the analysis of the same will be returned on the web page. Google Cloud APIs will be used in the background to perform the image analysis. The web application just accepts images from the user, sends them to the Google Vision API, receives response and displays it on the web page.
+The Image Analytics Solution is an online portal for analysis of images. The images are analyzed on various parameters such as landmark recognition, facial expression recognition, safe-search, text extraction, logo detection, label application etc. The user is required to upload images and the analysis of the same will be returned on the web page. Google Cloud APIs will be used in the background to perform the image analysis. The web application just accepts images from the user, sends them to the Google Vision API, receives response and displays it on the web page.
 
 Purpose
 -------
 
-> This quick start guide is provided to the user to assist user in understanding the Image Analytics Solution available marketplace.
+This quick start guide is provided to the user to assist user in understanding the Image Analytics Solution available marketplace.
 
 Solution
 --------
 
-> The solution will consist of two container images with dependent software’s. One container work as deployer of the solution and another container holds the application integrating with GCP Vision API for analytics.
+The solution will consist of two container images with dependent software’s. One container work as deployer of the solution and another container holds the application integrating with GCP Vision API for analytics.
 
 Pricing
 =======
 
-> The default configuration allows you to run a fully functional portal. You can customize the configuration later when deploying this solution. Estimated costs are based on 30-day, 24 hours per day usage in Central US region. Sustained use discount is included.The Kubernetes itself is free and user is charged only for VMs that are used in the Kubernetes Cluster. 
+The default configuration allows you to run a fully functional portal. You can customize the configuration later when deploying this solution. Estimated costs are based on 30-day, 24 hours per day usage in Central US region. Sustained use discount is included.The Kubernetes itself is free and user is charged only for VMs that are used in the Kubernetes Cluster. 
 
   **Item**                                                        **Estimated costs**
   --------------------------------------------------------------- ---------------------
@@ -58,8 +58,7 @@ Prerequisites to Installation
 
         -   If the above mentioned scope is not present on the cluster then the application would not be able to access the Google Cloud Vision API and image analysis would not be performed. This results in undefined behaviour of the application.
 
--   The application requires that Google Cloud Vision API is enabled in the project. You can enable the API by visiting this link: 
-    > [*https://console.cloud.google.com/apis/library/vision.googleapis.com*](https://console.cloud.google.com/apis/library/vision.googleapis.com)
+-   The application requires that Google Cloud Vision API is enabled in the project. You can enable the API by visiting this link:[*https://console.cloud.google.com/apis/library/vision.googleapis.com*](https://console.cloud.google.com/apis/library/vision.googleapis.com)
 
 Installation Steps and Running the Application
 ==============================================
