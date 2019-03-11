@@ -1,10 +1,3 @@
-| A | B | C | D | E |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-
-
 Overview
 ========
 This quick start guide is provided to the user to assist user in understanding the Image Analytics Solution available marketplace. 
