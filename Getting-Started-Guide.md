@@ -167,7 +167,19 @@ Set the below environment variables as it is
 export APP_NAME=image-analytics-solution
 export TAG=1.5
 ```
-
+Pull our [marketplace-k8s-app-tools](https://github.com/GoogleCloudPlatform/marketplace-k8s-app-tools) dev container. It contains everything necessary for deploying the application.
+```
+docker pull gcr.io/cloud-marketplace-tools/k8s/dev
+```
+Extract the helper script for running the dev tools.
+```
+mkdir $HOME/bin
+BIN_FILE="$HOME/bin/mpdev"
+docker run \
+  gcr.io/cloud-marketplace-tools/k8s/dev \
+  cat /scripts/dev > "$BIN_FILE"
+chmod +x "$BIN_FILE"
+```
 
 Maintenance & Support
 =====================
