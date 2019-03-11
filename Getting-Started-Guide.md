@@ -1,6 +1,6 @@
-**Image Analytics Solution**
-
-**GCP Marketplace Kubernetes Deployment**
+Overview
+========
+This is a getting starting guide for the Image Analytics Solution. The steps described here pertain to Google Cloud Platform Marketplace Deployment of Kubernetes application named Image Analytics Solution.
 
 > **Copyright Notice**
 
@@ -11,8 +11,8 @@ photocopying or otherwise, without the express consent of HCL
 Technologies. This document is intended for internal circulation only
 and not meant for external distribution.
 
-Introduction
-============
+Solution Information
+====================
 
 The Image Analytics Solution is an online portal for analysis of images. The images are analyzed on various parameters such as landmark recognition, facial expression recognition, safe-search, text extraction, logo detection, label application etc. The user is required to upload images and the analysis of the same will be returned on the web page. Google Cloud APIs will be used in the background to perform the image analysis. The web application just accepts images from the user, sends them to the Google Vision API, receives response and displays it on the web page.
 
