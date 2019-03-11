@@ -22,30 +22,17 @@ and not meant for external distribution.
 Introduction
 ============
 
-> The Image Analytics Solution is an online portal for analysis of
-> images. The images are analyzed on various parameters such as landmark
-> recognition, facial expression recognition, safe-search, text
-> extraction, logo detection, label application etc. The user is
-> required to upload images and the analysis of the same will be
-> returned on the web page. Google Cloud APIs will be used in the
-> background to perform the image analysis. The web application just
-> accepts images from the user, sends them to the Google Vision API,
-> receives response and displays it on the web page.
+> The Image Analytics Solution is an online portal for analysis of images. The images are analyzed on various parameters such as landmark recognition, facial expression recognition, safe-search, text extraction, logo detection, label application etc. The user is required to upload images and the analysis of the same will be returned on the web page. Google Cloud APIs will be used in the background to perform the image analysis. The web application just accepts images from the user, sends them to the Google Vision API, receives response and displays it on the web page.
 
 Purpose
 -------
 
-> []{#_3znysh7 .anchor}This quick start guide is provided to the user to
-> assist user in understanding the Image Analytics Solution available
-> marketplace.
+> []{#_3znysh7 .anchor}This quick start guide is provided to the user to assist user in understanding the Image Analytics Solution available marketplace.
 
 Solution
 --------
 
-> []{#_tyjcwt .anchor}The solution will consist of two container images
-> with dependent software’s. One container work as deployer of the
-> solution and another container holds the application integrating with
-> GCP Vision API for analytics.
+> []{#_tyjcwt .anchor}The solution will consist of two container images with dependent software’s. One container work as deployer of the solution and another container holds the application integrating with GCP Vision API for analytics.
 
 Pricing
 =======
