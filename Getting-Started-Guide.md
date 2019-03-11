@@ -60,49 +60,55 @@ Quick Installation with Google Marketplace
 > 
 > Here we can see option to create a new cluster to deploy your solution on it, zone of cluster, namespace, app instance name, Kubernetes cluster name on which the solution will be deployed. 
 
-3. On clicking the select existing cluster, you are taken to a page where you can select an existing cluster on which you want to deploy your application. If you find an eligible cluster to deploy your application upon then you can select it from the dropdown.
+3. You need select existing cluster by clicking **Select Existing Cluster**. The selected cluster from the drop down will be use to deploy the application. 
 
 > ![](./media/image4.png)
 > 
 > Here you have options to select an existing cluster to deploy your applications on, namespace, application name, Kubernetes cluster name which should be same as the selected cluster.
 
-4. On clicking the ‘Deploy’ button on this screen, this solution is deployed on the selected cluster and the status of the same can be seen on the screen as shown below:
+4. You can click ‘Deploy’ button on this screen after verifying cluster and respective details. Once you click on **Deploy** button the solution will start deploying and status of the same can be seen on the screen as shown below:
 
 > ![](./media/image1.png)
 > 
-> Wait for the solution to be deployed. 
+> Wait for the deployment to be completed in your cluster. 
 
-5. Once the solution is deployed successfully we are taken to the solution instance page as below:
+5. You are taken to the solution instance page as below after sucessful deployment:
 
 > ![](./media/image2.png)
 > 
 > Here we can see description, documentation and next steps to be followed in order to get this application up and running.
 
-6. There are other screens which are related to the resources deployed by the solution instance on the cluster. Deployed workloads can be seen on clicking the “Workloads” button on the left hand menu:
+### Post Deployment Verification
+
+1. **Workloads :** Deployed workloads can be seen on clicking the “Workloads” button on the left hand menu.
 
 > ![](./media/image13.png)
 
-7. Also we can see deployed services in the solution instance.
+2. **Services :** Check you have got all services of the solution instance as shown in image shown below.
 
 > ![](./media/image7.png)
 
-8. Also we can see deployed configurations across all clusters: 
+3. **Configurations :** Verify configurations across all clusters and match it with the image shown below. 
 
 > ![](./media/image8.png)
 
-9. To start the application go to the services page and click on the endpoint address of your solution instance. You will reach the homepage of the web server eg: [*http://35.200.182.118:8080/*](http://35.200.182.118:8080/)
+### Starting Image Analytics Solution
+
+1. Go to the services page and click on the endpoint address of your solution instance. 
+
+2. You will be navigate to the homepage of the web server eg: [*http://35.200.182.118:8080/*](http://35.200.182.118:8080/) as shown in image below.
 
 > ![](./media/image12.png)
 > 
-> You do not need to do anything on this page. 
+> You do not need to do anything on this page.
 
-10. You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the web application Image Analytics Solution.
+3. You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the web application Image Analytics Solution.
 
 > ![](./media/image10.png)
 > 
 > Here you can select the types of Image Analysis to perform on your images by clicking on buttons eg: Labels, Logos. Clicking on the buttons turn them blue. Now click on the browse button and select the images on which you want to perform analysis.
 
-11. You shall see the results of analysis on this page.
+4. You shall see the results of analysis on this page.
 
 > ![](./media/image9.png)
 > 
@@ -148,7 +154,7 @@ You need to run this command once.
 
 The Application resource is defined by the [https://github.com/kubernetes/community/tree/master/sig-apps](Kubernetes SIG-apps) community. The source code can be found on [https://github.com/kubernetes-sigs/application](github.com/kubernetes-sigs/application).
 
-### Install the Application
+### Deploy the Image Analytics Solution
 Navigate to the `image-analytics-solution` directory:
 ```
 cd gcpvision/
