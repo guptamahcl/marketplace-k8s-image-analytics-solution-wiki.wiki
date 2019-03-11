@@ -54,7 +54,7 @@ Quick Installation with Google Marketplace
 > 
 > Here we can see solution name, tag, company name, solution description, overview, about company, about Kubernetes app, pricing, tutorials, terms, solution type, last updated, category, repository path, container images, tag description.
 
-2. On clicking the CONFIGURE button on the solution details page we are taken to a screen to input the required configuration and deploy the solution
+2. On clicking the **CONFIGURE** button on the solution details page we are taken to a screen to input the required configuration and deploy the solution
 
 > ![](./media/image6.png)
 > 
