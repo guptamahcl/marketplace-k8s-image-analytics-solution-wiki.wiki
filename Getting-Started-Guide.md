@@ -27,7 +27,7 @@ The default configuration allows you to run a fully functional portal. You can 
 |  **Item**                                                        |**Estimated costs**|
 |  --------------------------------------------------------------- |-------------------|
 |  The web Portal does not charge usage fees from the end-users.   |\$0.00/month|
-|  Google Compute Engine Costs|
+|  **Google Compute Engine Costs** |
 |  VM instance: 1 shared vCPU + 1.7 GB memory (g1-small)           |\$19.71/month|
 |  Standard Persistent Disk: 10GB                                  |\$0.40/month|
 |  Sustained use discount                                          |− \$5.91/month|
