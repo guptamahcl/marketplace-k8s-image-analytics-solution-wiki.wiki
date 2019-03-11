@@ -15,9 +15,9 @@ and not meant for external distribution.
 Solution Information
 ====================
 
-The Image Analytics Solution is an online portal for analysis of images. The images are analyzed on various parameters such as landmark recognition, facial expression recognition, safe-search, text extraction, logo detection, label application etc. The user is required to upload images and the analysis of the same will be returned on the web page. Google Cloud APIs will be used in the background to perform the image analysis. The web application just accepts images from the user, sends them to the Google Vision API, receives response and displays it on the web page.
+The Image Analytics Solution is an online portal for analysis of images. The images are analyzed on various parameters such as landmark recognition, facial expression recognition, safe-search, text extraction, logo detection, label detection etc. The user is required to upload images and the analysis of the same will be returned on the web page. Google Cloud APIs will be used in the background to perform the image analysis. The solution just accepts images from the user, sends them to the Google Vision API, receives response and displays it on the web page.
 
-The solution will consist of two container images with dependent software’s. One container work as deployer of the solution and another container holds the application integrating with GCP Vision API for analytics.
+The solution will consist of two container images with dependent software’s. One container work as deployer of the solution and another container holds the deployment integrating with GCP Vision API for analytics.
 
 Pricing
 =======
@@ -37,13 +37,13 @@ The default configuration allows you to run a fully functional portal. You can 
 Prerequisites to Installation
 =============================
 
-- The application requires following scopes to be applied to the cluster:
+- The solution requires following scopes to be applied to the cluster:
   - **cloud-platform** [*https://www.googleapis.com/auth/cloud-platform*](https://www.googleapis.com/auth/cloud-platform)
-    - This application consumes Google Cloud Vision API. 
-    - The cluster in which we are deploying this application should have aforesaid (cloud-platform) scope.
-    - In case cloud-platform scope is not available on the cluster then the application would not be able to complete image analysis which is the end objective of application. Hence users will get unexpected behaviour.
+    - This solution consumes Google Cloud Vision API. 
+    - The cluster in which we are deploying this solution should have aforesaid (cloud-platform) scope.
+    - In case cloud-platform scope is not available on the cluster then the solution would not be able to perform image analysis. Hence users will see unexpected behavior.
 
-- As mentioned above, this application requires that Google Cloud Vision API. These API should be enabled in the project. You can enable the API by visiting this link: [*https://console.cloud.google.com/apis/library/vision.googleapis.com*](https://console.cloud.google.com/apis/library/vision.googleapis.com)
+- As mentioned above, this solution uses Google Cloud Vision API. This API should be enabled in the project. You can enable the API by visiting this link: [*https://console.cloud.google.com/apis/library/vision.googleapis.com*](https://console.cloud.google.com/apis/library/vision.googleapis.com)
 
 Quick Installation with Google Marketplace
 ==============================================
@@ -60,11 +60,11 @@ Quick Installation with Google Marketplace
 > 
 > Here we can see option to create a new cluster to deploy your solution on it, zone of cluster, namespace, app instance name, Kubernetes cluster name on which the solution will be deployed. 
 
-3. You need select existing cluster by clicking **Select Existing Cluster**. The selected cluster from the drop down will be use to deploy the application. 
+3. If you want, you can select existing cluster by clicking **Select Existing Cluster**. The selected cluster from the drop down will be use to deploy the solution. Or you can select appropriate zone and click on **Create new cluster**. This will create a new cluster for your solution's deployment. **Note: The new cluster may not have the required scope as mentioned in the prerequisites. Thus you may need to create new node-pool with cloud-platform scope in it.**
 
 > ![](./media/image4.png)
 > 
-> Here you have options to select an existing cluster to deploy your applications on, namespace, application name, Kubernetes cluster name which should be same as the selected cluster.
+> Here you have options to select an existing cluster to deploy your solution on, namespace, solution name, Kubernetes cluster name which should be same as the selected cluster name.
 
 4. You can click ‘Deploy’ button on this screen after verifying cluster and respective details. Once you click on **Deploy** button the solution will start deploying and status of the same can be seen on the screen as shown below:
 
@@ -76,7 +76,7 @@ Quick Installation with Google Marketplace
 
 > ![](./media/image2.png)
 > 
-> Here we can see description, documentation and next steps to be followed in order to get this application up and running.
+> Here we can see description, documentation and next steps to be followed in order to get this solution up and running.
 
 ### Post Deployment Verification
 
@@ -102,7 +102,7 @@ Quick Installation with Google Marketplace
 > 
 > You do not need to do anything on this page.
 
-3. You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the web application Image Analytics Solution.
+3. You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the Image Analytics Solution.
 
 > ![](./media/image10.png)
 > 
@@ -171,7 +171,7 @@ Set the below environment variables as it is
 export APP_NAME=image-analytics-solution
 export TAG=1.5
 ```
-Pull our [marketplace-k8s-app-tools](https://github.com/GoogleCloudPlatform/marketplace-k8s-app-tools) dev container. It contains everything necessary for deploying the application.
+Pull our [marketplace-k8s-app-tools](https://github.com/GoogleCloudPlatform/marketplace-k8s-app-tools) dev container. It contains everything necessary for deploying the solution
 ```
 docker pull gcr.io/cloud-marketplace-tools/k8s/dev
 ```
