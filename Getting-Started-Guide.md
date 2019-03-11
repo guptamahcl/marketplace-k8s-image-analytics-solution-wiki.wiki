@@ -48,65 +48,65 @@ Prerequisites to Installation
 Installation Steps and Running the Application
 ==============================================
 
-a)  Kubernetes Clusters: Where the Kubernetes Applications are installed. For deploying Kubernetes Apps there are two options (1) You use a suitable existing cluster for deploying your application. (2) You create a new cluster for deploying your application on it. Below is a screenshot of screen showing clusters in our project.
+1. Kubernetes Clusters: Where the Kubernetes Applications are installed. For deploying Kubernetes Apps there are two options (1) You use a suitable existing cluster for deploying your application. (2) You create a new cluster for deploying your application on it. Below is a screenshot of screen showing clusters in our project.
 
 ![](./media/image5.png)
 
-b\) Solution details page which can be seen after clicking on solution icon in the marketplace.
+2. Solution details page which can be seen after clicking on solution icon in the marketplace.
 
 ![](./media/image3.png)
 
 Here we can see solution name, tag, company name, solution description, overview, about company, about Kubernetes app, pricing, tutorials, terms, solution type, last updated, category, repository path, container images, tag description.
 
-c\) On clicking the CONFIGURE button on the solution details page we are taken to a screen to input the required configuration and deploy the solution
+3. On clicking the CONFIGURE button on the solution details page we are taken to a screen to input the required configuration and deploy the solution
 
 ![](./media/image6.png)
 
 Here we can see option to create a new cluster to deploy your solution on it, zone of cluster, namespace, app instance name, Kubernetes cluster name on which the solution will be deployed. 
 
-d\) On clicking the select existing cluster, you are taken to a page where you can select an existing cluster on which you want to deploy your application. If you find an eligible cluster to deploy your application upon then you can select it from the dropdown.
+4. On clicking the select existing cluster, you are taken to a page where you can select an existing cluster on which you want to deploy your application. If you find an eligible cluster to deploy your application upon then you can select it from the dropdown.
 
 ![](./media/image4.png)
 
 Here you have options to select an existing cluster to deploy your applications on, namespace, application name, Kubernetes cluster name which should be same as the selected cluster.
 
-e\) On clicking the ‘Deploy’ button on this screen, this solution is deployed on the selected cluster and the status of the same can be seen on the screen as shown below:
+5. On clicking the ‘Deploy’ button on this screen, this solution is deployed on the selected cluster and the status of the same can be seen on the screen as shown below:
 
 ![](./media/image1.png)
 
 Wait for the solution to be deployed. 
 
-f\) Once the solution is deployed successfully we are taken to the solution instance page as below:
+6. Once the solution is deployed successfully we are taken to the solution instance page as below:
 
 ![](./media/image2.png)
 
 Here we can see description, documentation and next steps to be followed in order to get this application up and running.
 
-g\) There are other screens which are related to the resources deployed by the solution instance on the cluster. Deployed workloads can be seen on clicking the “Workloads” button on the left hand menu:
+7. There are other screens which are related to the resources deployed by the solution instance on the cluster. Deployed workloads can be seen on clicking the “Workloads” button on the left hand menu:
 
 ![](./media/image13.png)
 
-h\) Also we can see deployed services in the solution instance.
+8. Also we can see deployed services in the solution instance.
 
 ![](./media/image7.png)
 
-i\) Also we can see deployed configurations across all clusters: 
+9. Also we can see deployed configurations across all clusters: 
 
 ![](./media/image8.png)
 
-j\) To start the application go to the services page and click on the endpoint address of your solution instance. You will reach the homepage of the web server eg: [*http://35.200.182.118:8080/*](http://35.200.182.118:8080/)
+10. To start the application go to the services page and click on the endpoint address of your solution instance. You will reach the homepage of the web server eg: [*http://35.200.182.118:8080/*](http://35.200.182.118:8080/)
 
 ![](./media/image12.png)
 
 You do not need to do anything on this page. 
 
-k\) You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the web application Image Analytics Solution.
+11. You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the web application Image Analytics Solution.
 
 ![](./media/image10.png)
 
 Here you can select the types of Image Analysis to perform on your images by clicking on buttons eg: Labels, Logos. Clicking on the buttons turn them blue. Now click on the browse button and select the images on which you want to perform analysis.
 
-l\) You shall see the results of analysis on this page.
+12. You shall see the results of analysis on this page.
 
 ![](./media/image9.png)
 
