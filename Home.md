@@ -93,37 +93,37 @@ Wait for the solution to be deployed.
 
 f\) Once the solution is deployed successfully we are taken to the solution instance page as below:
 
-> ![](./media/image2.png){width="6.5in" height="2.9722222222222223in"}
+![](./media/image2.png)
 
 Here we can see description, documentation and next steps to be followed in order to get this application up and running.
 
 g\) There are other screens which are related to the resources deployed by the solution instance on the cluster. Deployed workloads can be seen on clicking the “Workloads” button on the left hand menu:
 
-> ![](./media/image13.png){width="6.5in" height="2.9583333333333335in"}
+![](./media/image13.png)
 
 h\) Also we can see deployed services in the solution instance.
 
-> ![](./media/image7.png){width="6.5in" height="2.9722222222222223in"}
+![](./media/image7.png)
 
 i\) Also we can see deployed configurations across all clusters: 
 
-> ![](./media/image8.png){width="6.5in" height="2.9722222222222223in"}
+![](./media/image8.png)
 
 j\) To start the application go to the services page and click on the endpoint address of your solution instance. You will reach the homepage of the web server eg: [*http://35.200.182.118:8080/*](http://35.200.182.118:8080/)
 
-> ![](./media/image12.png){width="6.5in" height="3.4722222222222223in"}
+![](./media/image12.png)
 
 You do not need to do anything on this page. 
 
 k\) You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the web application Image Analytics Solution.
 
-> ![](./media/image10.png){width="6.5in" height="3.4583333333333335in"}
+![](./media/image10.png)
 
 Here you can select the types of Image Analysis to perform on your images by clicking on buttons eg: Labels, Logos. Clicking on the buttons turn them blue. Now click on the browse button and select the images on which you want to perform analysis.
 
 l\) You shall see the results of analysis on this page.
 
-> ![](./media/image9.png){width="6.5in" height="3.4722222222222223in"}
+![](./media/image9.png)
 
 To perform the analysis again, you can press the browse button and select more images for analysis.
 
