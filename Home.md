@@ -65,7 +65,7 @@ Installation Steps and Running the Application
 
 a)  Kubernetes Clusters: Where the Kubernetes Applications are installed. For deploying Kubernetes Apps there are two options (1) You use a suitable existing cluster for deploying your application. (2) You create a new cluster for deploying your application on it. Below is a screenshot of screen showing clusters in our project.
 
-> ![](./media/image5.png){}
+> ![](./media/image5.png)
 
 b\) Solution details page which can be seen after clicking on solution icon in the marketplace.
 
