@@ -58,7 +58,7 @@ Prerequisites to Installation
 
         -   If the above mentioned scope is not present on the cluster then the application would not be able to access the Google Cloud Vision API and image analysis would not be performed. This results in undefined behaviour of the application.
 
--   The application requires that Google Cloud Vision API is enabled in the project. You can enable the API by visiting this link:[*https://console.cloud.google.com/apis/library/vision.googleapis.com*](https://console.cloud.google.com/apis/library/vision.googleapis.com)
+-   The application requires that Google Cloud Vision API is enabled in the project. You can enable the API by visiting this link: [*https://console.cloud.google.com/apis/library/vision.googleapis.com*](https://console.cloud.google.com/apis/library/vision.googleapis.com)
 
 Installation Steps and Running the Application
 ==============================================
