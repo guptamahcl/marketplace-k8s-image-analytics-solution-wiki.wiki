@@ -115,9 +115,7 @@ Quick Installation with Google Marketplace
 Command line instructions
 =========================
 
-```
-git clone https://github.com/guptamahcl/gcpvision-k8s-marketplace.git
-```
+`git clone https://github.com/guptamahcl/gcpvision-k8s-marketplace.git`
 
 Maintenance & Support
 =====================
