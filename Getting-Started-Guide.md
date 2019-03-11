@@ -48,23 +48,19 @@ Prerequisites to Installation
 Quick Installation with Google Marketplace
 ==============================================
 
-1. Kubernetes Clusters: Where the Kubernetes Applications are installed. For deploying Kubernetes Apps there are two options (1) You use a suitable existing cluster for deploying your application. (2) You create a new cluster for deploying your application on it. Below is a screenshot of screen showing clusters in our project.
-
-> ![](./media/image5.png)
-
-2. Solution details page which can be seen after clicking on solution icon in the marketplace.
+1. Solution details page which can be seen after clicking on solution icon in the marketplace.
 
 > ![](./media/image3.png)
 > 
 > Here we can see solution name, tag, company name, solution description, overview, about company, about Kubernetes app, pricing, tutorials, terms, solution type, last updated, category, repository path, container images, tag description.
 
-3. On clicking the CONFIGURE button on the solution details page we are taken to a screen to input the required configuration and deploy the solution
+2. On clicking the CONFIGURE button on the solution details page we are taken to a screen to input the required configuration and deploy the solution
 
 > ![](./media/image6.png)
 > 
 > Here we can see option to create a new cluster to deploy your solution on it, zone of cluster, namespace, app instance name, Kubernetes cluster name on which the solution will be deployed. 
 
-4. On clicking the select existing cluster, you are taken to a page where you can select an existing cluster on which you want to deploy your application. If you find an eligible cluster to deploy your application upon then you can select it from the dropdown.
+3. On clicking the select existing cluster, you are taken to a page where you can select an existing cluster on which you want to deploy your application. If you find an eligible cluster to deploy your application upon then you can select it from the dropdown.
 
 > ![](./media/image4.png)
 > 
