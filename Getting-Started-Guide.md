@@ -132,7 +132,8 @@ Configure `kubectl` to connect to the new cluster:
 gcloud container clusters get-credentials "$CLUSTER" --zone "$ZONE"
 ```
 
-
+### Clone this repo
+Clone this repo
 ```
 git clone https://github.com/guptamahcl/gcpvision-k8s-marketplace.git
 ```
