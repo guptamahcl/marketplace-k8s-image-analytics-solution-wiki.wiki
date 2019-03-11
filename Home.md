@@ -69,25 +69,25 @@ a)  Kubernetes Clusters: Where the Kubernetes Applications are installed. For de
 
 b\) Solution details page which can be seen after clicking on solution icon in the marketplace.
 
-> ![](./media/image3.png){width="6.5in" height="2.9722222222222223in"}
+![](./media/image3.png)
 
 Here we can see solution name, tag, company name, solution description, overview, about company, about Kubernetes app, pricing, tutorials, terms, solution type, last updated, category, repository path, container images, tag description.
 
 c\) On clicking the CONFIGURE button on the solution details page we are taken to a screen to input the required configuration and deploy the solution
 
-> ![](./media/image6.png){width="6.5in" height="2.9722222222222223in"}
+![](./media/image6.png)
 
 Here we can see option to create a new cluster to deploy your solution on it, zone of cluster, namespace, app instance name, Kubernetes cluster name on which the solution will be deployed. 
 
 d\) On clicking the select existing cluster, you are taken to a page where you can select an existing cluster on which you want to deploy your application. If you find an eligible cluster to deploy your application upon then you can select it from the dropdown.
 
-> ![](./media/image4.png){width="6.5in" height="2.986111111111111in"}
+![](./media/image4.png)
 
 Here you have options to select an existing cluster to deploy your applications on, namespace, application name, Kubernetes cluster name which should be same as the selected cluster.
 
 e\) On clicking the ‘Deploy’ button on this screen, this solution is deployed on the selected cluster and the status of the same can be seen on the screen as shown below:
 
-> ![](./media/image1.png){width="6.5in" height="2.9722222222222223in"}
+![](./media/image1.png)
 
 Wait for the solution to be deployed. 
 
