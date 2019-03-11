@@ -95,75 +95,56 @@ Wait for the solution to be deployed.
 f\) Once the solution is deployed successfully we are taken to the solution instance page as below:
 
 > ![](./media/image2.png){width="6.5in" height="2.9722222222222223in"}
->
-> Here we can see description, documentation and next steps to be
-> followed in order to get this application up and running.
->
-> g\) There are other screens which are related to the resources deployed
-> by the solution instance on the cluster. Deployed workloads can be seen
-> on clicking the “Workloads” button on the left hand menu:
->
+
+Here we can see description, documentation and next steps to be followed in order to get this application up and running.
+
+g\) There are other screens which are related to the resources deployed by the solution instance on the cluster. Deployed workloads can be seen on clicking the “Workloads” button on the left hand menu:
+
 > ![](./media/image13.png){width="6.5in" height="2.9583333333333335in"}
->
-> h\) Also we can see deployed services in the solution instance.
->
+
+h\) Also we can see deployed services in the solution instance.
+
 > ![](./media/image7.png){width="6.5in" height="2.9722222222222223in"}
->
-> i\) Also we can see deployed configurations across all clusters:
->
+
+i\) Also we can see deployed configurations across all clusters: 
+
 > ![](./media/image8.png){width="6.5in" height="2.9722222222222223in"}
->
-> j\) To start the application go to the services page and click on the
-> endpoint address of your solution instance. You will reach the homepage
-> of the web server eg:
-> [*http://35.200.182.118:8080/*](http://35.200.182.118:8080/)
->
+
+j\) To start the application go to the services page and click on the endpoint address of your solution instance. You will reach the homepage of the web server eg: [*http://35.200.182.118:8080/*](http://35.200.182.118:8080/)
+
 > ![](./media/image12.png){width="6.5in" height="3.4722222222222223in"}
->
-> You do not need to do anything on this page.
->
-> j\) You shall now append “/gcpvision” to the url of the page eg:
-> [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision)
-> and press enter. You will now be seeing the homepage of the web
-> application Image Analytics Solution.
->
+
+You do not need to do anything on this page. 
+
+j\) You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the web application Image Analytics Solution.
+
 > ![](./media/image10.png){width="6.5in" height="3.4583333333333335in"}
->
-> Here you can select the types of Image Analysis to perform on your
-> images by clicking on buttons eg: Labels, Logos. Clicking on the
-> buttons turn them blue. Now click on the browse button and select the
-> images on which you want to perform analysis.
->
-> k\) You shall see the results of analysis on this page.
->
+
+Here you can select the types of Image Analysis to perform on your images by clicking on buttons eg: Labels, Logos. Clicking on the buttons turn them blue. Now click on the browse button and select the images on which you want to perform analysis.
+
+k\) You shall see the results of analysis on this page.
+
 > ![](./media/image9.png){width="6.5in" height="3.4722222222222223in"}
->
-> To perform the analysis again, you can press the browse button and
-> select more images for analysis.
+
+To perform the analysis again, you can press the browse button and select more images for analysis.
 
 Maintenance & Support
 =====================
 
-> Provides technical support for installation and setup issues
-> through our support center.
->
-> [*hcl.gcp.pilot@gmail.com*](mailto:hcl.gcp.pilot@gmail.com). 
+Provides technical support for installation and setup issues through our support center. [*hcl.gcp.pilot@gmail.com*](mailto:hcl.gcp.pilot@gmail.com). 
 
 Terms of service
 ================
 
-> By using this product you agree to the GCP Marketplace Terms of
-> Service and the terms and conditions of the 3rd party software
-> license.
+By using this product you agree to the GCP Marketplace Terms of Service and the terms and conditions of the 3rd party software license.
 
 Tools Required
 ==============
 
-> Operating System :- Windows/Linux OS
->
-> Application: Web Browser Application (Firefox/Chrome)
+Operating System :- Windows/Linux OS
+Application: Web Browser Application (Firefox/Chrome)
 
 References
 ==========
 
-> [*https://cloud.google.com/vision/docs/*](https://cloud.google.com/vision/docs/)
+[*https://cloud.google.com/vision/docs/*](https://cloud.google.com/vision/docs/)
