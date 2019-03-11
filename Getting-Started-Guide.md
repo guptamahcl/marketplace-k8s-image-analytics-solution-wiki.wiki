@@ -188,7 +188,12 @@ Run the following to diagnose and correctly setup your environment.
 ```
 mpdev /scripts/doctor.py
 ```
-
+Replace values corresponding to `name, namespace, GCP_CLUSTER_NAME, GCP_IMAGE_PATH` according to your own values. Run the following command to deploy your application. The `gcr.io/hcl-vm-public` corresponds to the `REGISTRY` variable above. 'image-analytics-solution` corresponds to APP_NAME variable above. `1.5` refers to the TAG variable above.
+```
+mpdev /scripts/install \
+  --deployer=$REGISTRY/$APP_NAME/deployer:$TAG \
+  --parameters='{"name": "test-deployment", "namespace": "default", "GCP_CLUSTER_NAME": "cluster-1", "GCP_IMAGE_PATH": "gcr.io/hcl-vm-public/image-analytics-solution:1.5"}'
+```
 
 Maintenance & Support
 =====================
