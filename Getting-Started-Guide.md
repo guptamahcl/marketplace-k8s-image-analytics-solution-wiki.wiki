@@ -202,7 +202,7 @@ Provides technical support for installation and setup issues through our suppor
 Terms of service
 ================
 
-By using this product you agree to the [GCP Marketplace Terms of Service](https://console.cloud.google.com/tos?id=launcher) and the terms and conditions of the 3rd party software license.
+By using this product you agree to the [GCP Marketplace Terms of Service](https://console.cloud.google.com/tos?id=launcher).
 
 Tools Required
 ==============
