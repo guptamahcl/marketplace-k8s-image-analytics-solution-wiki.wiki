@@ -157,7 +157,7 @@ cd gcpvision/
 ```
 
 ### Configure the app with environment variables
-Choose an registry name, [https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/](namespace) for the app. In most cases, you can use the `default` namespace.
+Choose an registry name, [namespace](https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/) for the app. In most cases, you can use the `default` namespace.
 ```
 export REGISTRY=gcr.io/$(gcloud config get-value project | tr ':' '/')
 export NAMESPACE=default
