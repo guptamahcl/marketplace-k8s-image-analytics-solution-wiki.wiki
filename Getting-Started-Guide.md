@@ -164,7 +164,6 @@ cd gcpvision/
 Choose an registry name, [namespace](https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/) for the app. In most cases, you can use the `default` namespace.
 ```
 export REGISTRY=gcr.io/$(gcloud config get-value project | tr ':' '/')
-export NAMESPACE=default
 ```
 Set the below environment variables as it is
 ```
@@ -188,7 +187,7 @@ Run the following to diagnose and correctly setup your environment.
 ```
 mpdev /scripts/doctor.py
 ```
-Replace values corresponding to `name, namespace, GCP_CLUSTER_NAME, GCP_IMAGE_PATH` according to your own values. Run the following command to deploy your application. The `gcr.io/hcl-vm-public` corresponds to the `REGISTRY` variable above. 'image-analytics-solution` corresponds to APP_NAME variable above. `1.5` refers to the TAG variable above.
+Replace values corresponding to `name, namespace, GCP_CLUSTER_NAME, GCP_IMAGE_PATH` according to your own values. Run the following command to deploy your application. The `gcr.io/hcl-vm-public` corresponds to the `REGISTRY` variable above. `image-analytics-solution` corresponds to `APP_NAME` variable above. `1.5` refers to the `TAG` variable above.
 ```
 mpdev /scripts/install \
   --deployer=$REGISTRY/$APP_NAME/deployer:$TAG \
