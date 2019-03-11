@@ -114,6 +114,9 @@ Quick Installation with Google Marketplace
 
 Command line instructions
 =========================
+You can use Google Cloud Shell or a local workstation in the further instructions.
+![](./media/google-cloud-shell.svg)
+
 
 ```
 git clone https://github.com/guptamahcl/gcpvision-k8s-marketplace.git
