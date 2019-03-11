@@ -8,9 +8,9 @@
 
 **Date: 11^th^ Mar 2019**
 
-**Copyright Notice**
+> **Copyright Notice**
 
-This document contains proprietary information of HCL Technologies Ltd.
+> This document contains proprietary information of HCL Technologies Ltd.
 No part of this document may be reproduced, stored, copied, or
 transmitted in any form or by means of electronic, mechanical,
 photocopying or otherwise, without the express consent of HCL
