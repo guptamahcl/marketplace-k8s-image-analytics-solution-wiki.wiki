@@ -66,43 +66,43 @@ Quick Installation with Google Marketplace
 > 
 > Here you have options to select an existing cluster to deploy your applications on, namespace, application name, Kubernetes cluster name which should be same as the selected cluster.
 
-5. On clicking the ‘Deploy’ button on this screen, this solution is deployed on the selected cluster and the status of the same can be seen on the screen as shown below:
+4. On clicking the ‘Deploy’ button on this screen, this solution is deployed on the selected cluster and the status of the same can be seen on the screen as shown below:
 
 > ![](./media/image1.png)
 > 
 > Wait for the solution to be deployed. 
 
-6. Once the solution is deployed successfully we are taken to the solution instance page as below:
+5. Once the solution is deployed successfully we are taken to the solution instance page as below:
 
 > ![](./media/image2.png)
 > 
 > Here we can see description, documentation and next steps to be followed in order to get this application up and running.
 
-7. There are other screens which are related to the resources deployed by the solution instance on the cluster. Deployed workloads can be seen on clicking the “Workloads” button on the left hand menu:
+6. There are other screens which are related to the resources deployed by the solution instance on the cluster. Deployed workloads can be seen on clicking the “Workloads” button on the left hand menu:
 
 > ![](./media/image13.png)
 
-8. Also we can see deployed services in the solution instance.
+7. Also we can see deployed services in the solution instance.
 
 > ![](./media/image7.png)
 
-9. Also we can see deployed configurations across all clusters: 
+8. Also we can see deployed configurations across all clusters: 
 
 > ![](./media/image8.png)
 
-10. To start the application go to the services page and click on the endpoint address of your solution instance. You will reach the homepage of the web server eg: [*http://35.200.182.118:8080/*](http://35.200.182.118:8080/)
+9. To start the application go to the services page and click on the endpoint address of your solution instance. You will reach the homepage of the web server eg: [*http://35.200.182.118:8080/*](http://35.200.182.118:8080/)
 
 > ![](./media/image12.png)
 > 
 > You do not need to do anything on this page. 
 
-11. You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the web application Image Analytics Solution.
+10. You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the web application Image Analytics Solution.
 
 > ![](./media/image10.png)
 > 
 > Here you can select the types of Image Analysis to perform on your images by clicking on buttons eg: Labels, Logos. Clicking on the buttons turn them blue. Now click on the browse button and select the images on which you want to perform analysis.
 
-12. You shall see the results of analysis on this page.
+11. You shall see the results of analysis on this page.
 
 > ![](./media/image9.png)
 > 
