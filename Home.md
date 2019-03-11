@@ -115,13 +115,13 @@ j\) To start the application go to the services page and click on the endpoint a
 
 You do not need to do anything on this page. 
 
-j\) You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the web application Image Analytics Solution.
+k\) You shall now append “/gcpvision” to the url of the page eg: [*http://35.200.182.118:8080/gcpvision*](http://35.200.182.118:8080/gcpvision) and press enter. You will now be seeing the homepage of the web application Image Analytics Solution.
 
 > ![](./media/image10.png){width="6.5in" height="3.4583333333333335in"}
 
 Here you can select the types of Image Analysis to perform on your images by clicking on buttons eg: Labels, Logos. Clicking on the buttons turn them blue. Now click on the browse button and select the images on which you want to perform analysis.
 
-k\) You shall see the results of analysis on this page.
+l\) You shall see the results of analysis on this page.
 
 > ![](./media/image9.png){width="6.5in" height="3.4722222222222223in"}
 
