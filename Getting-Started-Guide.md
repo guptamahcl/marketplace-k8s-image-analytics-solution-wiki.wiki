@@ -182,6 +182,10 @@ docker run \
   cat /scripts/dev > "$BIN_FILE"
 chmod +x "$BIN_FILE"
 ```
+Run the following to diagnose and correctly setup your environment.
+```
+mpdev /scripts/doctor.py
+```
 
 Maintenance & Support
 =====================
