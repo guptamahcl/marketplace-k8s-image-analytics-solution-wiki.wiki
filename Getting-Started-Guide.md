@@ -138,6 +138,18 @@ Clone this repo
 git clone https://github.com/guptamahcl/gcpvision-k8s-marketplace.git
 ```
 
+### Install the Application resource definition
+An Application resource is a collection of individual Kubernetes components, such as Services, Deployments, and so on, that you can manage as a group.
+
+To set up your cluster to understand Application resources, run the following command:
+```
+kubectl apply -f "https://raw.githubusercontent.com/GoogleCloudPlatform/marketplace-k8s-app-tools/master/crd/app-crd.yaml"
+```
+
+You need to run this command once.
+
+The Application resource is defined by the [https://github.com/kubernetes/community/tree/master/sig-apps](Kubernetes SIG-apps) community. The source code can be found on [https://github.com/kubernetes-sigs/application](github.com/kubernetes-sigs/application).
+
 Maintenance & Support
 =====================
 
