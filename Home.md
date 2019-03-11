@@ -17,8 +17,6 @@ photocopying or otherwise, without the express consent of HCL
 Technologies. This document is intended for internal circulation only
 and not meant for external distribution.
 
-[]{#_gjdgxs .anchor}Contents
-
 Introduction
 ============
 
@@ -27,22 +25,17 @@ Introduction
 Purpose
 -------
 
-> []{#_3znysh7 .anchor}This quick start guide is provided to the user to assist user in understanding the Image Analytics Solution available marketplace.
+> This quick start guide is provided to the user to assist user in understanding the Image Analytics Solution available marketplace.
 
 Solution
 --------
 
-> []{#_tyjcwt .anchor}The solution will consist of two container images with dependent software’s. One container work as deployer of the solution and another container holds the application integrating with GCP Vision API for analytics.
+> The solution will consist of two container images with dependent software’s. One container work as deployer of the solution and another container holds the application integrating with GCP Vision API for analytics.
 
 Pricing
 =======
 
-> The default configuration allows you to run a fully functional
-> portal. You can customize the configuration later when deploying this
-> solution. Estimated costs are based on 30-day, 24 hours per day usage
-> in Central US region. Sustained use discount is included.The
-> Kubernetes itself is free and user is charged only for VMs that are
-> used in the Kubernetes Cluster.
+> The default configuration allows you to run a fully functional portal. You can customize the configuration later when deploying this solution. Estimated costs are based on 30-day, 24 hours per day usage in Central US region. Sustained use discount is included.The Kubernetes itself is free and user is charged only for VMs that are used in the Kubernetes Cluster. 
 
   **Item**                                                        **Estimated costs**
   --------------------------------------------------------------- ---------------------
@@ -59,104 +52,48 @@ Pricing
 Prerequisites to Installation
 =============================
 
--   The application requires following scopes to be applied to the
-    > cluster:
+-   The application requires following scopes to be applied to the cluster:
 
     -   [*https://www.googleapis.com/auth/cloud-platform*](https://www.googleapis.com/auth/cloud-platform)
 
-        -   If the above mentioned scope is not present on the cluster
-            > then the application would not be able to access the
-            > Google Cloud Vision API and image analysis would not be
-            > performed. This results in undefined behaviour of the
-            > application.
+        -   If the above mentioned scope is not present on the cluster then the application would not be able to access the Google Cloud Vision API and image analysis would not be performed. This results in undefined behaviour of the application.
 
--   The application requires that Google Cloud Vision API is enabled in
-    > the project. You can enable the API by visiting this link:
+-   The application requires that Google Cloud Vision API is enabled in the project. You can enable the API by visiting this link: 
     > [*https://console.cloud.google.com/apis/library/vision.googleapis.com*](https://console.cloud.google.com/apis/library/vision.googleapis.com)
-
-Overview of Installation
-========================
-
--   As a subscriber you visit [*GCP
-    > Marketplace*](https://cloud.google.com/marketplace/) to search or
-    > navigate to product that runs on [*Google Cloud
-    > Platform*](https://cloud.google.com/).
-
--   The software can be available in many forms, including [*Virtual
-    > Machines*](https://cloud.google.com/compute/docs/instances/) and
-    > [*Kubernetes
-    > Applications*](https://cloud.google.com/marketplace/docs/kubernetes-apps/).
-    > When you choose a product, you are taken to the product’s listing
-    > page.
-
--   The page has information about the product, pricing, usage, support,
-    > and product reviews. To subscribe to the product, you click on the
-    > CONFIGURE button.
-
--   Once the subscription is processed, you can configure fulfillment
-    > options, software versions, and regions you want to use the
-    > product on, and then launch the product.
-
--   You can find your product by visiting the [*Google Cloud
-    > Console*](https://console.cloud.google.com/home/dashboard?project=hcl-vm-public)
-    > or through [*gcloud*](https://cloud.google.com/sdk/gcloud/)
-    > command line. The installed product is listed in the
-    > Kubernetes &gt; Application link.
 
 Installation Steps and Running the Application
 ==============================================
 
-a)  Kubernetes Clusters: Where the Kubernetes Applications are
-    > installed. For deploying Kubernetes Apps there are two options (1)
-    > You use a suitable existing cluster for deploying your
-    > application. (2) You create a new cluster for deploying your
-    > application on it. Below is a screenshot of screen showing
-    > clusters in our project.
+a)  Kubernetes Clusters: Where the Kubernetes Applications are installed. For deploying Kubernetes Apps there are two options (1) You use a suitable existing cluster for deploying your application. (2) You create a new cluster for deploying your application on it. Below is a screenshot of screen showing clusters in our project.
 
 > ![](./media/image5.png){width="6.5in" height="2.9583333333333335in"}
->
-> b\) Solution details page which can be seen after clicking on solution
-> icon in the marketplace.
->
+
+b\) Solution details page which can be seen after clicking on solution icon in the marketplace.
+
 > ![](./media/image3.png){width="6.5in" height="2.9722222222222223in"}
->
-> Here we can see solution name, tag, company name, solution
-> description, overview, about company, about Kubernetes app, pricing,
-> tutorials, terms, solution type, last updated, category, repository
-> path, container images, tag description.
->
-> c\) On clicking the CONFIGURE button on the solution details page we are
-> taken to a screen to input the required configuration and deploy the
-> solution
->
+
+Here we can see solution name, tag, company name, solution description, overview, about company, about Kubernetes app, pricing, tutorials, terms, solution type, last updated, category, repository path, container images, tag description.
+
+c\) On clicking the CONFIGURE button on the solution details page we are taken to a screen to input the required configuration and deploy the solution
+
 > ![](./media/image6.png){width="6.5in" height="2.9722222222222223in"}
->
-> Here we can see option to create a new cluster to deploy your solution
-> on it, zone of cluster, namespace, app instance name, Kubernetes
-> cluster name on which the solution will be deployed.
->
-> d\) On clicking the select existing cluster, you are taken to a page
-> where you can select an existing cluster on which you want to deploy
-> your application. If you find an eligible cluster to deploy your
-> application upon then you can select it from the dropdown.
->
+
+Here we can see option to create a new cluster to deploy your solution on it, zone of cluster, namespace, app instance name, Kubernetes cluster name on which the solution will be deployed. 
+
+d\) On clicking the select existing cluster, you are taken to a page where you can select an existing cluster on which you want to deploy your application. If you find an eligible cluster to deploy your application upon then you can select it from the dropdown.
+
 > ![](./media/image4.png){width="6.5in" height="2.986111111111111in"}
->
-> Here you have options to select an existing cluster to deploy your
-> applications on, namespace, application name, Kubernetes cluster name
-> which should be same as the selected cluster.
->
-> e\) On clicking the ‘Deploy’ button on this screen, this solution is
-> deployed on the selected cluster and the status of the same can be seen
-> on the screen as shown below:
->
+
+Here you have options to select an existing cluster to deploy your applications on, namespace, application name, Kubernetes cluster name which should be same as the selected cluster.
+
+e\) On clicking the ‘Deploy’ button on this screen, this solution is deployed on the selected cluster and the status of the same can be seen on the screen as shown below:
+
 > ![](./media/image1.png){width="6.5in" height="2.9722222222222223in"}
->
-> Wait for the solution to be deployed.
->
-> f\) Once the solution is deployed successfully we are taken to the
-> solution instance page as below:
->
+
+Wait for the solution to be deployed. 
+
+f\) Once the solution is deployed successfully we are taken to the solution instance page as below:
+
 > ![](./media/image2.png){width="6.5in" height="2.9722222222222223in"}
 >
 > Here we can see description, documentation and next steps to be
