@@ -2,7 +2,8 @@ Overview
 ========
 This is a getting starting guide for the Image Analytics Solution. The steps described here pertain to Google Cloud Platform Marketplace Deployment of Kubernetes application named Image Analytics Solution.
 
-> **Copyright Notice**
+Copyright Notice
+================
 
 > This document contains proprietary information of HCL Technologies Ltd.
 No part of this document may be reproduced, stored, copied, or
