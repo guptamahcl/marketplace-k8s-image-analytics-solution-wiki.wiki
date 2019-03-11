@@ -114,8 +114,8 @@ Quick Installation with Google Marketplace
 
 Command line instructions
 =========================
-You can use Google Cloud Shell or a local workstation in the further instructions.
-![](./media/google-cloud-shell.svg)
+You can use [*https://cloud.google.com/shell/*](Google Cloud Shell) or a local workstation in the further instructions.
+![https://cloud.google.com/shell/](./media/google-cloud-shell.svg)
 
 
 ```
