@@ -45,7 +45,7 @@ Prerequisites to Installation
 
 - As mentioned above, this application requires that Google Cloud Vision API. These API should be enabled in the project. You can enable the API by visiting this link: [*https://console.cloud.google.com/apis/library/vision.googleapis.com*](https://console.cloud.google.com/apis/library/vision.googleapis.com)
 
-Installation Steps and Running the Application
+Quick Installation with Google Marketplace
 ==============================================
 
 1. Kubernetes Clusters: Where the Kubernetes Applications are installed. For deploying Kubernetes Apps there are two options (1) You use a suitable existing cluster for deploying your application. (2) You create a new cluster for deploying your application on it. Below is a screenshot of screen showing clusters in our project.
@@ -111,6 +111,13 @@ Installation Steps and Running the Application
 > ![](./media/image9.png)
 > 
 > To perform the analysis again, you can press the browse button and select more images for analysis.
+
+Command line instructions
+=========================
+
+```
+git clone https://github.com/guptamahcl/gcpvision-k8s-marketplace.git
+```
 
 Maintenance & Support
 =====================
