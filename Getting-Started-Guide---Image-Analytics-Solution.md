@@ -1,12 +1,4 @@
-**Image Analytics Solution**
-
-**(Getting Started Guide)**
-
 **GCP Marketplace Kubernetes Deployment**
-
-**Version No.: 1.1**
-
-**Date: 11^th^ Mar 2019**
 
 > **Copyright Notice**
 
