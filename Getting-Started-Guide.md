@@ -38,7 +38,7 @@ Prerequisites to Installation
 =============================
 
 - The application requires following scopes to be applied to the cluster:
-  - cloud-platform [*https://www.googleapis.com/auth/cloud-platform*](https://www.googleapis.com/auth/cloud-platform)
+  - **cloud-platform** [*https://www.googleapis.com/auth/cloud-platform*](https://www.googleapis.com/auth/cloud-platform)
     - This application consumes Google Cloud Vision API. 
     - The cluster in which we are deploying this application should have aforesaid (cloud-platform) scope.
     - In case cloud-platform scope is not available on the cluster then the application would not be able to complete image analysis which is the end objective of application. Hence users will get unexpected behaviour.
