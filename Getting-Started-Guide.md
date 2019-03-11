@@ -118,6 +118,20 @@ You can use [Google Cloud Shell](https://cloud.google.com/shell/) or a local wor
 
 [![Open in Cloud Shell](./media/google-cloud-shell.svg)](https://console.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https://github.com/guptamahcl/gcpvision-k8s-marketplace&cloudshell_working_dir=gcpvision)
 
+### Create a Kubernetes Cluster
+Create a Kubernetes Cluster
+```
+export CLUSTER=cluster-1
+export ZONE=asia-south1-b
+
+gcloud container clusters create "$CLUSTER" --zone "$ZONE"
+```
+
+Configure `kubectl` to connect to the new cluster:
+```
+gcloud container clusters get-credentials "$CLUSTER" --zone "$ZONE"
+```
+
 
 ```
 git clone https://github.com/guptamahcl/gcpvision-k8s-marketplace.git
